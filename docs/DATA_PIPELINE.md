@@ -64,8 +64,8 @@ New episodes appear in the feed on Tuesdays and Thursdays.
 4. Commit `data/` with `feat(tags): tag <story>`. The next release ships it.
 
 The scheduled `feed_sync` CI job runs steps 1–2 weekly and fails when untagged
-stories exist, as a reminder (docs/CI.md). Turn its schedule on once the
-back catalogue is fully tagged. Until then it would fail every week.
+stories exist, as a reminder (docs/CI.md). A failed run therefore usually means
+there are new episodes to tag.
 
 ## Known grouping edge cases
 

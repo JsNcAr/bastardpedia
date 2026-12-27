@@ -6,12 +6,12 @@ Victorian explorers, Cold War spooks, medieval tyrants, Gilded Age grifters.
 The podcast has 450+ stories across 1,000+ episodes. Episode titles are jokes,
 and descriptions rarely say where or when a story happens. Bastardpedia
 classifies every story with a strict taxonomy (themes, roles, regions, years)
-tagged by an AI agent from the episode transcripts and reviewed by a person. It
-then lets you filter and search them, and links straight to the official
-episodes.
+tagged by an AI agent from the episode transcripts. A person reviews some of
+the records, and the rest are marked unreviewed. It then lets you filter and
+search them, and links straight to the official episodes.
 
-> **Status: 0.1.0, pre-release.** Tag specification done (taxonomy 0.2.0),
-> scaffold built, no stories tagged yet. Public site at
+> **Status: 0.1.0, pre-release.** The catalogue is tagged (taxonomy 0.8.0),
+> mostly unreviewed, and the site is not deployed yet. Public site at
 > `bastardpedia.ramsus.site` once the first release is cut. See
 > [docs/ROADMAP.md](docs/ROADMAP.md).
 
