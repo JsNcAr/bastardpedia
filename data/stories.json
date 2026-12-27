@@ -13986,5 +13986,125 @@
       }
     ],
     "reruns": []
+  },
+  {
+    "id": "how-jesus-christ-s-chinese-brother-killed-20-million-people",
+    "kind": "episode",
+    "subject_title": "How Jesus Christ's Chinese Brother Killed 20 Million(+) People",
+    "first_published": "2026-12-01T10:00:00+00:00",
+    "parts": [
+      {
+        "guid": "4896edf6-e38f-4986-a20e-b511016cbfa0",
+        "title": "Part One: How Jesus Christ's Chinese Brother Killed 20 Million(+) People",
+        "part": 1,
+        "published": "2026-12-01T10:00:00+00:00"
+      },
+      {
+        "guid": "16a34ef5-ffa6-4f29-b071-b514016e27af",
+        "title": "Part Two: How Jesus Christ's Chinese Brother Killed 20 Million(+) People",
+        "part": 2,
+        "published": "2026-12-03T10:00:00+00:00"
+      },
+      {
+        "guid": "deca2c18-82f7-4226-9601-b51a0024a1e6",
+        "title": "Part Three: How Jesus Christ's Chinese Brother Killed 20 Million(+) People",
+        "part": 3,
+        "published": "2026-12-08T10:00:00+00:00"
+      },
+      {
+        "guid": "3c9d6fe3-62b9-47bd-9334-b51b015ce427",
+        "title": "Part Four: How Jesus Christ's Chinese Brother Killed 20 Million(+) People",
+        "part": 4,
+        "published": "2026-12-10T13:00:00+00:00"
+      }
+    ],
+    "reruns": []
+  },
+  {
+    "id": "it-could-happen-here-weekly-260",
+    "kind": "ichh_weekly",
+    "subject_title": "It Could happen Here Weekly 260",
+    "first_published": "2026-12-05T05:40:00+00:00",
+    "parts": [
+      {
+        "guid": "3b21c469-beb0-4398-9533-b517004a5265",
+        "title": "It Could happen Here Weekly 260",
+        "part": 1,
+        "published": "2026-12-05T05:40:00+00:00"
+      }
+    ],
+    "reruns": []
+  },
+  {
+    "id": "it-could-happen-here-weekly-261",
+    "kind": "ichh_weekly",
+    "subject_title": "It Could happen Here Weekly 261",
+    "first_published": "2026-12-12T05:00:00+00:00",
+    "parts": [
+      {
+        "guid": "85e19c77-5985-4e98-9808-b51e0035eb75",
+        "title": "It Could happen Here Weekly 261",
+        "part": 1,
+        "published": "2026-12-12T05:00:00+00:00"
+      }
+    ],
+    "reruns": []
+  },
+  {
+    "id": "frank-dux-the-fakest-ninja-in-fake-ninja-history",
+    "kind": "episode",
+    "subject_title": "Frank Dux: The Fakest Ninja In Fake Ninja History",
+    "first_published": "2026-12-15T10:00:00+00:00",
+    "parts": [
+      {
+        "guid": "7a0e3451-2cb0-45a6-95bd-b5200166c1e9",
+        "title": "Part One: Frank Dux: The Fakest Ninja In Fake Ninja History",
+        "part": 1,
+        "published": "2026-12-15T10:00:00+00:00"
+      },
+      {
+        "guid": "1351957b-04a3-42d9-a30f-b522017befc2",
+        "title": "Part Two: Frank Dux: The Fakest Ninja In Fake Ninja History",
+        "part": 2,
+        "published": "2026-12-17T10:00:00+00:00"
+      }
+    ],
+    "reruns": []
+  },
+  {
+    "id": "it-could-happen-here-weekly-262",
+    "kind": "ichh_weekly",
+    "subject_title": "It Could happen Here Weekly 262",
+    "first_published": "2026-12-19T05:00:00+00:00",
+    "parts": [
+      {
+        "guid": "aaea484e-0b97-4a97-868b-b52500116f06",
+        "title": "It Could happen Here Weekly 262",
+        "part": 1,
+        "published": "2026-12-19T05:00:00+00:00"
+      }
+    ],
+    "reruns": []
+  },
+  {
+    "id": "christmas-non-bastard-dolly-parton-america-s-secular-saint",
+    "kind": "episode",
+    "subject_title": "Christmas Non-Bastard: Dolly Parton, America's Secular Saint",
+    "first_published": "2026-12-22T10:00:00+00:00",
+    "parts": [
+      {
+        "guid": "304e9058-5f55-4e46-b426-b5270179e710",
+        "title": "Part One: Christmas Non-Bastard: Dolly Parton, America's Secular Saint",
+        "part": 1,
+        "published": "2026-12-22T10:00:00+00:00"
+      },
+      {
+        "guid": "9b1e6cc1-f478-421a-a64b-b529015b7545",
+        "title": "Part Two: Christmas Non-Bastard: Dolly Parton, America's Secular Saint",
+        "part": 2,
+        "published": "2026-12-24T10:00:00+00:00"
+      }
+    ],
+    "reruns": []
   }
 ]
