@@ -1,0 +1,79 @@
+{
+  "story_id": "frank-dux-the-fakest-ninja-in-fake-ninja-history",
+  "taxonomy_version": "0.8.0",
+  "tagged_by": {
+    "agent": "claude-code-subagent",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-27"
+  },
+  "format": "deep-dive",
+  "subjects": [
+    {
+      "name": "Frank Dux",
+      "kind": "person",
+      "role": "primary",
+      "lifespan": { "start": 1956, "end": null }
+    },
+    {
+      "name": "Count Dante",
+      "kind": "person",
+      "role": "secondary",
+      "lifespan": { "start": 1939, "end": 1975 }
+    },
+    { "name": "Bloodsport", "kind": "media-work", "role": "secondary" }
+  ],
+  "roles": ["con-artist", "athlete-sports", "military-officer"],
+  "themes": {
+    "primary": "fraud-grift",
+    "secondary": ["entertainment-celebrity", "sports", "folklore-legend", "propaganda-media"]
+  },
+  "regions": {
+    "origin": ["CA", "US"],
+    "setting": ["US"],
+    "subdivisions": ["US-CA"],
+    "polities": [],
+    "scope": "national"
+  },
+  "time": {
+    "main_span": { "start": 1975, "end": null },
+    "covered_span": { "start": 1956, "end": 2026 },
+    "reaches_present": true,
+    "approximate": false
+  },
+  "summary": "Canadian-born martial arts instructor Frank Dux built a career in the US on unsupported claims of ninja training, a secret full-contact tournament, war heroics and CIA missions, which inspired the film Bloodsport.",
+  "content_warnings": ["graphic-violence"],
+  "content_mentions": ["child-sexual-abuse", "child-abuse"],
+  "keywords": [
+    "Kumite",
+    "ninjutsu",
+    "Tiger Tanaka",
+    "stolen valor",
+    "The Secret Man",
+    "Dux Ryu",
+    "Black Belt magazine",
+    "Sheldon Lettich",
+    "Jean-Claude Van Damme",
+    "Dojo Wars"
+  ],
+  "guests": ["Courtney Kosak"],
+  "confidence": {
+    "subjects": "high",
+    "roles": "medium",
+    "themes": "medium",
+    "regions": "medium",
+    "time": "high"
+  },
+  "evidence": [
+    { "facet": "time", "part": 1, "at": "00:09:05", "note": "Host gives Dux's birth date in 1956 in Toronto." },
+    { "facet": "subjects", "part": 1, "at": "00:30:38", "note": "Long segment on Count Dante, an earlier martial arts con man Dux borrowed from." },
+    { "facet": "content_warnings", "part": 1, "at": "00:41:36", "note": "Detailed account of a deadly armed brawl between rival dojos." },
+    { "facet": "themes", "part": 1, "at": "00:47:45", "note": "The secret tournament story and its publication in a martial arts magazine." },
+    { "facet": "themes", "part": 2, "at": "00:08:59", "note": "Making of Bloodsport and its effect on the karate and ninja craze." },
+    { "facet": "themes", "part": 2, "at": "00:36:21", "note": "Autobiography of invented covert missions and how it got published." },
+    { "facet": "content_mentions", "part": 1, "at": "00:01:03", "note": "Guest and hosts refer to a previous subject as a child sex offender." },
+    { "facet": "content_mentions", "part": 1, "at": "00:12:01", "note": "Hosts speculate that Dux's father may simply have been abusive to him." },
+    { "facet": "content_mentions", "part": 2, "at": "00:14:55", "note": "Check of Dux's child-rescue story against research on child trafficking." },
+    { "facet": "time", "part": 2, "at": "00:58:50", "note": "Public demonstration claim dated 1993; host says Dux is still alive." }
+  ],
+  "notes": "Kumite (Bahamas) and child-rescue (Philippines) events are treated as fabricated, so BS and PH are left out of setting. Ninja history in Japan is background. Child trafficking is discussed while debunking a claim, so child-abuse is listed as a mention. Main span starts with Dux's 1975 enlistment, when his claimed exploits begin."
+}

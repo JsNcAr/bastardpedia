@@ -1,0 +1,48 @@
+{
+  "story_id": "how-jesus-christ-s-chinese-brother-killed-20-million-people",
+  "taxonomy_version": "0.8.0",
+  "tagged_by": { "agent": "claude-code-subagent", "model": "claude-sonnet-5-6", "date": "2026-12-27" },
+  "format": "deep-dive",
+  "subjects": [
+    { "name": "Hong Xiuquan", "kind": "person", "role": "primary", "lifespan": { "start": 1814, "end": 1864 } },
+    { "name": "Taiping Rebellion", "kind": "event", "role": "secondary" },
+    { "name": "Yang Xiuqing", "kind": "person", "role": "secondary", "lifespan": { "start": 1821, "end": 1856 } },
+    { "name": "Hong Rengan", "kind": "person", "role": "secondary", "lifespan": { "start": 1822, "end": 1864 } }
+  ],
+  "roles": ["cult-leader", "dictator-autocrat"],
+  "themes": {
+    "primary": "cults-new-religions",
+    "secondary": ["civil-war", "authoritarianism", "war-war-crimes", "genocide-mass-killing", "diplomacy-foreign-policy", "education"]
+  },
+  "regions": {
+    "origin": ["CN"],
+    "setting": ["CN"],
+    "subdivisions": [],
+    "polities": ["qing-china"],
+    "scope": "national"
+  },
+  "time": {
+    "main_span": { "start": 1843, "end": 1864 },
+    "covered_span": { "start": 1814, "end": 1864 },
+    "reaches_present": false,
+    "approximate": false
+  },
+  "summary": "Failed civil-service candidate Hong Xiuquan declared himself the brother of Jesus and founded the Taiping Heavenly Kingdom, whose war against Qing China from 1850 to 1864 killed at least 20 million.",
+  "content_warnings": ["mass-atrocity", "graphic-violence", "torture"],
+  "content_mentions": ["sexual-violence", "child-sexual-abuse", "child-abuse", "suicide-self-harm"],
+  "keywords": ["Taiping Heavenly Kingdom", "God Worshipping Society", "Nanjing", "Guangzhou", "imperial examinations", "Zeng Guofan", "Opium Wars", "Li Xiucheng", "Shi Dakai", "Ever Victorious Army"],
+  "guests": ["Andrew Ti"],
+  "confidence": { "subjects": "high", "roles": "high", "themes": "high", "regions": "high", "time": "high" },
+  "evidence": [
+    { "facet": "time", "part": 1, "at": "00:19:48", "note": "Hong's birth is placed at the start of 1814" },
+    { "facet": "themes", "part": 1, "at": "00:23:49", "note": "Long account of the civil service exam system and Hong's failures" },
+    { "facet": "themes", "part": 3, "at": "00:19:13", "note": "British naval missions to Nanjing begin, followed at length" },
+    { "facet": "content_warnings", "part": 4, "at": "00:19:13", "note": "Trapped followers massacred, then mass beheadings" },
+    { "facet": "content_warnings", "part": 4, "at": "00:42:13", "note": "Execution by slow slicing is described in detail" },
+    { "facet": "content_mentions", "part": 2, "at": "00:04:29", "note": "Aside about billionaires and abuse of minors" },
+    { "facet": "content_mentions", "part": 4, "at": "00:53:56", "note": "Sexual violence noted during the sack of Nanjing" },
+    { "facet": "content_mentions", "part": 2, "at": "00:41:22", "note": "Foot binding of daughters is raised as physical harm to children" },
+    { "facet": "content_mentions", "part": 2, "at": "00:54:23", "note": "Families taking their own lives when the city is captured" }
+  ],
+  "notes": "Child abuse rests on indirect wording (foot binding, children taken from parents); the word scan found nothing. Sexual violence also covers the coerced palace women. main_span starts with the 1843 conversion; open war dates from 1850. Yang's and Hong Rengan's birth years are from general knowledge."
+}
