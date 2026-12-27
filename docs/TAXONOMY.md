@@ -5,7 +5,7 @@ How stories are classified, and why. The vocabularies themselves live in
 instructions are in [`tagging/PROMPT.md`](../tagging/PROMPT.md), and the record structure is in
 [`shared/schemas/story-tags.ts`](../shared/schemas/story-tags.ts).
 
-Current version: see `tagging/taxonomy/VERSION` (0.5.0, draft).
+Current version: see `tagging/taxonomy/VERSION` (0.8.0, draft).
 
 ## The unit: a story, not an episode
 
