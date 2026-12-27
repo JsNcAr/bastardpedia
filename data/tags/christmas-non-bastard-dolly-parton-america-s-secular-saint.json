@@ -1,0 +1,170 @@
+{
+  "story_id": "christmas-non-bastard-dolly-parton-america-s-secular-saint",
+  "taxonomy_version": "0.8.0",
+  "tagged_by": {
+    "agent": "claude-code-subagent",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-27"
+  },
+  "format": "hero",
+  "subjects": [
+    {
+      "name": "Dolly Parton",
+      "kind": "person",
+      "role": "primary",
+      "lifespan": {
+        "start": 1946,
+        "end": 2026
+      }
+    },
+    {
+      "name": "Porter Wagoner",
+      "kind": "person",
+      "role": "secondary",
+      "lifespan": {
+        "start": 1927,
+        "end": 2007
+      }
+    },
+    {
+      "name": "Dollywood",
+      "kind": "organization",
+      "org_type": "company",
+      "role": "secondary"
+    }
+  ],
+  "roles": [
+    "entertainer-artist",
+    "rescuer-humanitarian",
+    "business-executive"
+  ],
+  "themes": {
+    "primary": "entertainment-celebrity",
+    "secondary": [
+      "inequality-class",
+      "education",
+      "racism-white-supremacy",
+      "labor-exploitation"
+    ]
+  },
+  "regions": {
+    "origin": [
+      "US"
+    ],
+    "setting": [
+      "US",
+      "ZA"
+    ],
+    "subdivisions": [
+      "US-TN"
+    ],
+    "polities": [],
+    "scope": "national"
+  },
+  "time": {
+    "main_span": {
+      "start": 1967,
+      "end": 2026
+    },
+    "covered_span": {
+      "start": 1946,
+      "end": 2026
+    },
+    "reaches_present": true,
+    "approximate": false
+  },
+  "summary": "Dolly Parton rose from a poor Tennessee mountain childhood to country music and business stardom and gave away hundreds of millions, though the hosts also weigh her apartheid-era concert and her theme park's pay.",
+  "content_warnings": [],
+  "content_mentions": [
+    "sexual-violence",
+    "child-sexual-abuse",
+    "child-abuse",
+    "suicide-self-harm",
+    "animal-cruelty"
+  ],
+  "keywords": [
+    "country music",
+    "Jolene",
+    "I Will Always Love You",
+    "9 to 5",
+    "Imagination Library",
+    "Sun City",
+    "Dixie Stampede",
+    "Grand Ole Opry",
+    "Sevierville",
+    "Carl Dean"
+  ],
+  "guests": [
+    "Dan Friesen"
+  ],
+  "confidence": {
+    "subjects": "high",
+    "roles": "high",
+    "themes": "medium",
+    "regions": "high",
+    "time": "high"
+  },
+  "evidence": [
+    {
+      "facet": "time",
+      "part": 1,
+      "at": "00:09:01",
+      "note": "born January 1946 in the Great Smoky Mountains"
+    },
+    {
+      "facet": "themes",
+      "part": 2,
+      "at": "00:56:18",
+      "note": "Dollywood as employer, followed by discussion of its pay"
+    },
+    {
+      "facet": "themes",
+      "part": 2,
+      "at": "01:02:50",
+      "note": "school programs, scholarships and the Imagination Library"
+    },
+    {
+      "facet": "themes",
+      "part": 2,
+      "at": "01:14:38",
+      "note": "Confederacy-themed dinner show and its criticism"
+    },
+    {
+      "facet": "regions",
+      "part": 2,
+      "at": "00:43:01",
+      "note": "1982 concert at Sun City in apartheid South Africa"
+    },
+    {
+      "facet": "content_mentions",
+      "part": 1,
+      "at": "01:02:30",
+      "note": "false school rumor of a sexual assault on her"
+    },
+    {
+      "facet": "content_mentions",
+      "part": 1,
+      "at": "00:11:52",
+      "note": "her mother married at 15"
+    },
+    {
+      "facet": "content_mentions",
+      "part": 1,
+      "at": "00:49:56",
+      "note": "switch whippings at home as a child"
+    },
+    {
+      "facet": "content_mentions",
+      "part": 2,
+      "at": "00:38:54",
+      "note": "she was near suicidal while filming in the early 1980s"
+    },
+    {
+      "facet": "content_mentions",
+      "part": 1,
+      "at": "00:29:37",
+      "note": "rough handling of farm chickens and, from the host, of cows"
+    }
+  ],
+  "notes": "The transcript says she died in 2026. Child sexual abuse mention rests on asides: mother's marriage at 15 and unease about a love song co-written with an uncle at 11. Queer advocacy and AIDS work get a few minutes; no fitting theme (anti-lgbtq is about harm) so left out. No theme for philanthropy."
+}
